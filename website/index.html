@@ -2,12 +2,15 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="color-scheme" content="light only">
 		<title> Misthy Engine</title>
 		<link rel="stylesheet" href="style.css">
-		<link rel="icon" type="image/png" href="misthy_engine_logo_seffaf.ico">
+		<link rel="icon" type="image/x-icon" href="misthy_engine_logo_seffaf.ico">
 	</head>
 
 <body>
+
 <div class="div1">
 	<img src="misthy_engine_logo_seffaf.png" class="logo">
 
@@ -27,7 +30,6 @@
 			<p onclick="window.location.href='index.html'">- Ana Sayfa</p>
 		</div>
 	</div>
-</div>
 </div>
 
 <div class="anadiv">
@@ -85,7 +87,13 @@ Daha fazlası için "MisthyEngine-UserManual.pdf" dosyasını indirip görüntü
 	</div>
 </div>
 
-<script src="script.js"></script>
+<div class="mesajarka" id="mesajarka">
+	<div class="mesajkutu">
+		<p id="mesajyazi">Bu işlem şu anda mevcut değil.</p>
+		<button class="indirbtn" onclick="mesajKapat()">Tamam</button>
+	</div>
+</div>
 
+<script src="script.js"></script>
 </body>
 </html>
